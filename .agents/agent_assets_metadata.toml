@@ -42,3 +42,39 @@ id = "ABJnNNpzmyY8IXOcwSJKG"
 uri = "file://artifacts/hopemakers/src/assets/images/axfw-hero.png"
 type = "image"
 title = "AXFW Event Venue"
+
+[[generated]]
+id = "JyNpYGTpRvagTGzz1qVu6"
+uri = "file://artifacts/hopemakers/src/assets/images/gallery-1.png"
+type = "image"
+title = "gallery image 1"
+
+[[generated]]
+id = "d2t0WH7XcCVf3JpZFfl_9"
+uri = "file://artifacts/hopemakers/src/assets/images/gallery-2.png"
+type = "image"
+title = "gallery image 2"
+
+[[generated]]
+id = "tbys99L6EvcjrrOrKTVBP"
+uri = "file://artifacts/hopemakers/src/assets/images/gallery-3.png"
+type = "image"
+title = "gallery image 3"
+
+[[generated]]
+id = "qp8AdgY8uP_gJjwikYPII"
+uri = "file://artifacts/hopemakers/src/assets/images/gallery-4.png"
+type = "image"
+title = "gallery image 4"
+
+[[generated]]
+id = "15vyY-pZ1kkJSBOufavH0"
+uri = "file://artifacts/hopemakers/src/assets/images/designer-5.png"
+type = "image"
+title = "designer portrait 1"
+
+[[generated]]
+id = "-d221YmsEsyBVTLR8M1pC"
+uri = "file://artifacts/hopemakers/src/assets/images/designer-6.png"
+type = "image"
+title = "designer portrait 2"
