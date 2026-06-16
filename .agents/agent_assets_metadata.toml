@@ -1,0 +1,44 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "RNepBhdo-cvo2mp4IR3EF"
+uri = "file://artifacts/hopemakers/src/assets/images/hero-1.png"
+type = "image"
+title = "Eco Luxury Fashion Runway"
+
+[[generated]]
+id = "YJdQWMcy_uSWimgZ53lCA"
+uri = "file://artifacts/hopemakers/src/assets/images/designer-1.png"
+type = "image"
+title = "Designer Portrait 1"
+
+[[generated]]
+id = "7IK5TB01lCAkDbEqUztK2"
+uri = "file://artifacts/hopemakers/src/assets/images/designer-2.png"
+type = "image"
+title = "Designer Portrait 2"
+
+[[generated]]
+id = "XVg3rCIc1nDu729XftXS6"
+uri = "file://artifacts/hopemakers/src/assets/images/designer-3.png"
+type = "image"
+title = "Designer Portrait 3"
+
+[[generated]]
+id = "y9J9aM82-uzeSDHs7xYe3"
+uri = "file://artifacts/hopemakers/src/assets/images/designer-4.png"
+type = "image"
+title = "Designer Portrait 4"
+
+[[generated]]
+id = "srl1fYWOZbNz_zrVCMNfA"
+uri = "file://artifacts/hopemakers/src/assets/images/about-hero.png"
+type = "image"
+title = "About HopeMakers Network"
+
+[[generated]]
+id = "ABJnNNpzmyY8IXOcwSJKG"
+uri = "file://artifacts/hopemakers/src/assets/images/axfw-hero.png"
+type = "image"
+title = "AXFW Event Venue"

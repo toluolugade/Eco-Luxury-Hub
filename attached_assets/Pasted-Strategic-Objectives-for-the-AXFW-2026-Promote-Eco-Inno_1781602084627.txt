@@ -1,0 +1,88 @@
+Strategic Objectives for the AXFW 2026 
+• Promote Eco-Innovation: Highlight designers using recycled, organic, or ethically 
+sourced materials (textiles, footwear, and cosmetics). 
+• Economic Empowerment: Facilitate market access for 50+ female-led fashion and 
+beauty brands. 
+• Education & Advocacy: Host the "Hopemakers  Network Annual Summit" to bridge 
+the gap between traditional craftsmanship and sustainable business scaling. 
+• Community Integration: Recruit and train 100+ volunteers and models, fostering 
+professional growth within the Hope Makers Network. 
+Website Architecture:  
+The HopeMakers Network Portal 
+The website should be a Multi-Experience platform. One wing is the Network (The 
+Organziation), The wellness Wing (GOLF Training pictures), Annual Brunch (To share 
+pictures) and the other is AXFW (The Event). 
+Core Website (HopeMakers Network) 
+Home: Visionary video header showing your impact and previous galas.(use tvc news 
+video) 
+About Us: Our Story, The Constitution (PDF download), and Our Leadership. 
+The Gallery: High-resolution archives of past community activities and milestones. 
+Impact Areas: Dedicated sections for your start-up support to community members, 
+mentorship programs and the proposed Summer Doha Trip in August. 
+Membership: A portal for women to join the network formally. (attach registration goggle 
+doc link here), its free registration. 
+B. The AXFW 2026 Microsite (Integrated) 
+The Concept: Dedicated page for the "Green Fashion" theme. 
+Registration Hub: (See Section 3 for breakdown). 
+Schedule: Day-by-day breakdown (Summit, Runway, Exhibition). 
+Sponsorship: "Partner with Us" section for corporate entities. 
+3. Comprehensive Registration Hub (The "Get Involved" Section) 
+To manage the logistics, the website needs a sophisticated backend with separate forms for 
+each category: 
+Category 
+Required Information 
+Fashion Designers Brand name, collection title (Sustainability focus), lookbook 
+upload, workshop space needs. 
+Footwear & Bags Product categories (leather-alternatives, hand-woven), display 
+requirements, retail price points. 
+Cosmetics & 
+Beauty 
+Ingredient transparency (Cruelty-free/Organic), live demo 
+requests, sampling plans. 
+Models 
+Digital comp card (Height/Stats), walk video link, portfolio 
+upload. 
+Volunteers 
+Areas of interest (Backstage, Ushering, Social Media), 
+availability, CV. 
+Summit Attendees Ticket booking, industry sector, networking preferences. 
+For a project of this scale, we will need a CMS (Content Management System) like 
+WordPress (using Elementor) or Squarespace for their high-end visual capabilities. 
+Annual Summit Component 
+Title: The Hope Makers Summit: Sustainable Success 
+Focus: Bridging the gap between "Green Design" and "Profitability." 
+Hightlights; 
+Keynote speeches, panel discussions with government officials, "Pitch to the Network" 
+sessions where young designers can win grants or mentorship, awards to sustainable brands, 
+organizations and individuals supporting eco-friendly fashion in Nigeria. 
+Coming Soon!!! 
+The "Green" Certification & Standards: 
+Sustainability Criteria: On the registration form, add a "Sustainability Statement" box where 
+designers must explain why their collection is green (e.g., upcycled fabrics, zero-waste 
+cutting, natural dyes). 
+The "Green Badge": Create a digital "AXFW Sustainable Partner" badge that accepted 
+designers can display on their own social media. 
+Press & Media Accreditation Portal 
+For an event this big, we’ll have bloggers, journalists, and influencers wanting access. 
+Portal: Add a "Press" tab on the website where media houses can apply for passes. 
+Digital Press Kit: A hidden or public link containing the AXFW logo, high-res photos of the 
+convener (you), and the official event press release for them to download. 
+The "Hope Makers" Legacy Section (The Constitution) 
+The website will house the organization’s activities and constitution. 
+The Vault: A password-protected "Members Only" area where official Hope Makers 
+Network documents, meeting minutes, and the constitution live. This adds a layer of 
+exclusivity and professionalism to the network. 
+The "Founder’s Note": A dedicated page or video from you explaining the transition from 
+the network’s daily mission to this massive fashion week. 
+Technical Logistics (The "Boring" but Vital Stuff) 
+• Ticketing & QR Codes: We will need an integrated ticketing system (like Flutterwave 
+or Paystack) that sends a QR code to the attendee's email. 
+• Email Automation: A "Success" email that triggers automatically once a model or 
+volunteer registers, telling them when the audition or interview dates are. 
+• Mobile Optimization: 80% of our audience will view this site on their phones while at 
+the event. The "Schedule" and "Venue Map" must be extremely easy to read on a 
+small screen. 
+Post-Event "Eternal" Gallery 
+The "Lookbook": After November, the website shouldn't just go dark. You need a template 
+that allows you to easily upload the runway photos so the "Abuja Xtra Fashion Week" section 
+becomes a year-round portfolio for the designers involved.

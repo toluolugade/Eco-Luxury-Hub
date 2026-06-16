@@ -1,0 +1,31 @@
+kind = "web"
+previewPath = "/"
+title = "HopeMakers Network & AXFW 2026"
+version = "1.0.0"
+id = "artifacts/hopemakers"
+router = "path"
+
+[[integratedSkills]]
+name = "react-vite"
+version = "1.0.0"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 24994
+
+[services.development]
+run = "pnpm --filter @workspace/hopemakers run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/hopemakers", "run", "build" ]
+publicDir = "artifacts/hopemakers/dist/public"
+serve = "static"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "24994"
+BASE_PATH = "/"
